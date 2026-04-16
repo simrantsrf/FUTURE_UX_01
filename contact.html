@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Pickup - FreshFold</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                        <path
+                            d="M6.5 2h11a1.5 1.5 0 011.5 1.5v2A1.5 1.5 0 0117.5 7h-11A1.5 1.5 0 015 5.5v-2A1.5 1.5 0 016.5 2zM5 9h14l-1 13H6L5 9z" />
+                    </svg>
+                </div>
+                <span class="logo-text"><span>Fresh</span>Fold</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="service.html" class="nav-link">Services</a></li>
+                <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="index.html#tracking" class="nav-link">Track Order</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-nav-cta">Book Now </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mob-link">Home</a>
+            <a href="service.html" class="mob-link">Services</a>
+            <a href="index.html#pricing" class="mob-link">Pricing</a>
+            <a href="contact.html" class="mob-link">Contact</a>
+            <a href="contact.html" class="mob-cta">Book Now </a>
+        </div>
+    </nav>
+
+    <!-- BOOKING PAGE -->
+    <div class="booking-page">
+        <!-- LEFT: FORM -->
+        <div class="booking-form-col">
+            <div class="booking-form-inner" data-animate="fade-right">
+                <div class="booking-header">
+                    <div class="section-label" style="color:var(--blue-600)">Laundry pickup</div>
+                    <h1 class="booking-title">Schedule a Pickup</h1>
+                    <p class="booking-sub">Fill in the details below and we'll confirm your slot within minutes. Your
+                        clothes are in safe hands.</p>
+                </div>
+
+                <!-- PROGRESS INDICATOR -->
+                <div class="form-progress">
+                    <div class="form-progress-step active" id="prog-1">
+                        <div class="fp-dot">1</div>
+                        <div class="fp-label">Your Details</div>
+                    </div>
+                    <div class="form-progress-line"></div>
+                    <div class="form-progress-step" id="prog-2">
+                        <div class="fp-dot">2</div>
+                        <div class="fp-label">Service & Time</div>
+                    </div>
+                    <div class="form-progress-line"></div>
+                    <div class="form-progress-step" id="prog-3">
+                        <div class="fp-dot">3</div>
+                        <div class="fp-label">Confirm</div>
+                    </div>
+                </div>
+
+                <!-- FORM -->
+                <form id="bookingForm" novalidate>
+
+                    <!-- STEP 1 -->
+                    <div class="form-step active" id="step1">
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label class="form-label">Full Name <span class="req">*</span></label>
+                                <input class="form-input" type="text" id="fname" placeholder="Pratham Tulsyan" required />
+                                <div class="form-error" id="err-fname">Please enter your full name</div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone Number <span class="req">*</span></label>
+                                <input class="form-input" type="tel" id="phone" placeholder="+91 98000 00000"
+                                    required />
+                                <div class="form-error" id="err-phone">Please enter a valid phone number</div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input class="form-input" type="email" id="email" placeholder="pratham@example.com" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Pickup Address <span class="req">*</span></label>
+                            <input class="form-input" type="text" id="address"
+                                placeholder="House/flat number, street, area..." required />
+                            <div class="form-error" id="err-address">Please enter your pickup address</div>
+                        </div>
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label class="form-label">City <span class="req">*</span></label>
+                                <select class="form-select" id="city" required>
+                                    <option value="">Select city</option>
+                                    <option value="bangalore">Bangalore</option>
+                                    <option value="mumbai">Mumbai</option>
+                                    <option value="chennai">Chennai</option>
+                                    <option value="hyderabad">Hyderabad</option>
+                                    <option value="pune">Pune</option>
+                                </select>
+                                <div class="form-error" id="err-city">Please select your city</div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">PIN Code</label>
+                                <input class="form-input" type="text" id="pin" placeholder="560001" maxlength="6" />
+                            </div>
+                        </div>
+                        <button type="button" class="btn-form-next" onclick="nextStep(1)">
+                            Continue to Service Selection 
+                        </button>
+                    </div>
+
+                    <!-- STEP 2 -->
+                    <div class="form-step" id="step2">
+                        <div class="form-group">
+                            <label class="form-label">Service Required <span class="req">*</span></label>
+                            <div class="service-selector">
+                                <label class="service-option">
+                                    <input type="radio" name="service" value="washfold" checked />
+                                    <div class="service-opt-card">
+                                        <div class="soc-icon">⚡</div>
+                                        <div class="soc-info">
+                                            <div class="soc-name">Wash & Fold</div>
+                                            <div class="soc-price">From ₹49/kg</div>
+                                        </div>
+                                        <div class="soc-check">✓</div>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="radio" name="service" value="dryclean" />
+                                    <div class="service-opt-card">
+                                        <div class="soc-icon">⚡</div>
+                                        <div class="soc-info">
+                                            <div class="soc-name">Dry Cleaning</div>
+                                            <div class="soc-price">From ₹149/item</div>
+                                        </div>
+                                        <div class="soc-check">✓</div>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="radio" name="service" value="ironing" />
+                                    <div class="service-opt-card">
+                                        <div class="soc-icon">⚡</div>
+                                        <div class="soc-info">
+                                            <div class="soc-name">Steam Ironing</div>
+                                            <div class="soc-price">From ₹15/item</div>
+                                        </div>
+                                        <div class="soc-check">✓</div>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="radio" name="service" value="express" />
+                                    <div class="service-opt-card">
+                                        <div class="soc-icon">⚡</div>
+                                           <div class="soc-info">
+                                                 <div class="soc-name">Express Service</div>
+                                                 <div class="soc-price">From ₹99/kg</div>
+                                           </div>
+                                        <div class="soc-check">✓</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label class="form-label">Pickup Date <span class="req">*</span></label>
+                                <input class="form-input" type="date" id="pickupDate" required />
+                                <div class="form-error" id="err-date">Please select a pickup date</div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Preferred Time Slot <span class="req">*</span></label>
+                                <select class="form-select" id="timeSlot" required>
+                                    <option value="">Select time</option>
+                                    <option>8:00 AM - 10:00 AM</option>
+                                    <option>10:00 AM - 12:00 PM</option>
+                                    <option>12:00 PM - 2:00 PM</option>
+                                    <option>2:00 PM - 4:00 PM</option>
+                                    <option>4:00 PM - 6:00 PM</option>
+                                </select>
+                                <div class="form-error" id="err-time">Please select a time slot</div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Special Instructions</label>
+                            <textarea class="form-textarea" id="notes"
+                                placeholder="E.g., separate whites, use fragrance-free detergent, call before arriving..."></textarea>
+                        </div>
+                        <div class="form-btn-row">
+                            <button type="button" class="btn-form-back" onclick="prevStep(2)">← Back</button>
+                            <button type="button" class="btn-form-next" onclick="nextStep(2)">Review Booking →</button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: REVIEW & CONFIRM -->
+                    <div class="form-step" id="step3">
+                        <div class="review-card" id="reviewCard">
+                            <div class="review-title">Booking Summary</div>
+                            <div class="review-grid" id="reviewGrid">
+                                <!-- Filled by JS -->
+                            </div>
+                        </div>
+                        <div class="terms-check">
+                            <input type="checkbox" id="terms" />
+                            <label for="terms">I agree to FreshFold's <a href="#" style="color:var(--blue-600)">Terms of
+                                    Service</a> and <a href="#" style="color:var(--blue-600)">Privacy Policy</a></label>
+                        </div>
+                        <div class="form-error" id="err-terms" style="margin-top:4px">Please accept the terms to
+                            continue</div>
+                        <div class="form-btn-row">
+                            <button type="button" class="btn-form-back" onclick="prevStep(3)">← Edit Details</button>
+                            <button type="submit" class="btn-form-submit" id="submitBtn">
+                                <span id="submitText">Confirm Pickup →</span>
+                                <span id="submitLoader" style="display:none">Booking...</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SUCCESS STATE -->
+                    <div class="form-step" id="stepSuccess">
+                        <div class="success-state">
+                            <div class="success-icon">✅</div>
+                            <h2 class="success-title">Pickup Confirmed!</h2>
+                            <p class="success-desc">Your booking is confirmed. You'll receive an SMS & email
+                                confirmation shortly. Track your order in real-time once your pickup agent is assigned.
+                            </p>
+                            <div class="success-order-id">Order ID: <strong id="confirmedOrderId"></strong></div>
+                            <div class="success-actions">
+                                <a href="index.html#tracking" class="btn-primary">Track Order</a>
+                                <button type="button" class="btn-ghost" onclick="resetForm()">Book Another</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </form>
+
+                <div class="form-trust">
+                    <span class="trust-lock">🔒</span>
+                    Your information is private and secure. We never share your data.
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT: INFO PANEL -->
+        <div class="booking-info-col">
+            <div class="booking-info-inner">
+                <h2 class="info-title">Need help booking?</h2>
+                <p class="info-sub">Our team is available 7 days a week to assist you.</p>
+
+                <div class="contact-cards">
+                    <a href="tel:+919800012345" class="contact-card">
+                        <div class="cc-icon">📞</div>
+                        <div>
+                            <div class="cc-label">Phone</div>
+                            <div class="cc-val">+91 98000 12345</div>
+                        </div>
+                    </a>
+                    <a href="mailto:hello@freshfold.in" class="contact-card">
+                        <div class="cc-icon">✉️</div>
+                        <div>
+                            <div class="cc-label">Email</div>
+                            <div class="cc-val">hello@freshfold.in</div>
+                        </div>
+                    </a>
+                    <a href="#" class="contact-card">
+                        <div class="cc-icon">💬</div>
+                        <div>
+                            <div class="cc-label">WhatsApp</div>
+                            <div class="cc-val">+91 98000 12345</div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="service-hours-card">
+                    <div class="sh-title">Service Hours</div>
+                    <div class="sh-row">
+                        <span>Monday - Friday</span>
+                        <span>7:00 AM - 9:00 PM</span>
+                    </div>
+                    <div class="sh-row">
+                        <span>Saturday</span>
+                        <span>8:00 AM - 8:00 PM</span>
+                    </div>
+                    <div class="sh-row">
+                        <span>Sunday</span>
+                        <span>9:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+
+                <div class="coverage-card">
+                    <div class="coverage-pin">📍</div>
+                    <div class="coverage-text">
+                        <strong>Serving Bangalore, Mumbai,<br>Chennai, Hyderabad & Pune</strong>
+                        <div class="coverage-sub">Expanding to 20+ more cities in 2026</div>
+                    </div>
+                </div>
+
+                <div class="why-online-card">
+                    <div class="wo-title">Why book online?</div>
+                    <div class="wo-list">
+                        <div class="wo-item"><span class="wo-check">✓</span> Instant confirmation</div>
+                        <div class="wo-item"><span class="wo-check">✓</span> Real-time order tracking</div>
+                        <div class="wo-item"><span class="wo-check">✓</span> First-time 10% discount</div>
+                        <div class="wo-item"><span class="wo-check">✓</span> Secure payment options</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="booking.js"></script>
+</body>
+
+</html>

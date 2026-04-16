@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshFold - Laundry at Your Doorstep</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                        <path
+                            d="M6.5 2h11a1.5 1.5 0 011.5 1.5v2A1.5 1.5 0 0117.5 7h-11A1.5 1.5 0 015 5.5v-2A1.5 1.5 0 016.5 2zM5 9h14l-1 13H6L5 9z" />
+                    </svg>
+                </div>
+                <span class="logo-text"><span>Fresh</span>Fold</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="service.html" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#tracking" class="nav-link">Track Order</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-nav-cta">Book Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mob-link">Home</a>
+            <a href="service.html" class="mob-link">Services</a>
+            <a href="#pricing" class="mob-link">Pricing</a>
+            <a href="contact.html" class="mob-link">Contact</a>
+            <a href="contact.html" class="mob-cta">Book Now </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-content" data-animate="fade-up">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Now serving 50+ neighborhoods</span>
+                </div>
+                <h1 class="hero-title">
+                    Doorstep Laundry<br>
+                    Service <span class="hero-accent">in Minutes</span>
+                </h1>
+                <p class="hero-sub">
+                    Professional laundry picked up, cleaned, and delivered back to you - fresh, folded, and perfectly
+                    cared for every single time.
+                </p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn-primary">
+                        Schedule Pickup
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"
+                            viewBox="0 0 24 24">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="service.html" class="btn-ghost">See Our Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-num">15K+</div>
+                        <div class="stat-label">Happy customers</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <div class="stat-num">4.9⭐</div>
+                        <div class="stat-label">Average rating</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <div class="stat-num">24hr</div>
+                        <div class="stat-label">Turnaround time</div>
+                    </div>
+                </div>
+            </div>
+           <div class="hero-visual" data-animate="fade-left">
+    <div class="hero-card-stack">
+
+        <div class="order-card card-1">
+            <div class="order-card-icon" style="background:rgba(59,130,246,0.15)">🧺</div>
+            <div class="order-card-info">
+                <div class="order-card-title">Pickup Scheduled</div>
+                <div class="order-card-sub">Today, 2:00 PM · Order #FF-4829</div>
+            </div>
+            <span class="badge badge-blue">Confirmed</span>
+        </div>
+
+        <div class="order-card card-2">
+            <div class="order-card-icon" style="background:rgba(245,158,11,0.15)">⟳</div>
+            <div class="order-card-info">
+                <div class="order-card-title">In Cleaning Process</div>
+                <div class="order-card-sub">8 items - Wash & Fold</div>
+            </div>
+            <span class="badge badge-amber">In Progress</span>
+        </div>
+
+        <div class="order-card card-3">
+            <div class="order-card-icon" style="background:rgba(34,197,94,0.15)">🚚</div>
+            <div class="order-card-info">
+                <div class="order-card-title">Out for Delivery</div>
+                <div class="order-card-sub">Expected by 6:30 PM today</div>
+            </div>
+            <span class="badge badge-green">En Route</span>
+        </div>
+
+        <div class="hero-trust-line">
+            <div class="trust-avatar">👩</div>
+            <div class="trust-quote">"Your clothes are in safe hands ✓"</div>
+        </div>
+
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header center" data-animate="fade-up">
+                <div class="section-label">What we offer</div>
+                <h2 class="section-title">Professional laundry services<br>for every need</h2>
+                <p class="section-sub">From everyday wash & fold to delicate dry cleaning - we handle it all with
+                    precision and care.</p>
+            </div>
+            <div class="services-grid">
+                <a href="service.html" class="service-card" data-animate="fade-up" data-delay="0">
+                    <div class="service-icon" style="background:#EFF6FF">🧺</div>
+                    <h3 class="service-title">Wash & Fold</h3>
+                    <p class="service-desc">Full laundry service - washed, dried, and folded with care. Delivered same
+                        day or next day.</p>
+                    <div class="service-price">From ₹49 per kg</div>
+                    <div class="service-cta">Learn more <span class="arrow">→</span></div>
+                </a>
+                <a href="service.html" class="service-card" data-animate="fade-up" data-delay="100">
+                    <div class="service-icon" style="background:#FFF7ED">🧼</div>
+                    <h3 class="service-title">Dry Cleaning</h3>
+                    <p class="service-desc">Expert care for suits, formal wear, and delicate fabrics. Stain removal
+                        included.</p>
+                    <div class="service-price">From ₹149 per item</div>
+                    <div class="service-cta">Learn more <span class="arrow">→</span></div>
+                </a>
+                <a href="service.html" class="service-card" data-animate="fade-up" data-delay="200">
+                    <div class="service-icon" style="background:#F0FDF4">🧥</div>
+                    <h3 class="service-title">Steam Ironing</h3>
+                    <p class="service-desc">Crisp, wrinkle-free clothes every time. Perfect for office wear and occasion
+                        dressing.</p>
+                    <div class="service-price">From ₹15 per item</div>
+                    <div class="service-cta">Learn more <span class="arrow">→</span></div>
+                </a>
+                <a href="service.html" class="service-card" data-animate="fade-up" data-delay="300">
+                    <div class="service-icon" style="background:#FEF2F2">⚡</div>
+                    <h3 class="service-title">Express Service</h3>
+                    <p class="service-desc">3-hour turnaround for urgent needs. Pickup to delivery in under half a day.
+                    </p>
+                    <div class="service-price">From ₹99 per kg</div>
+                    <div class="service-cta">Learn more <span class="arrow">→</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-alt" id="how">
+        <div class="container">
+            <div class="section-header center" data-animate="fade-up">
+                <div class="section-label">Simple & Fast</div>
+                <h2 class="section-title">Three steps to fresh laundry</h2>
+                <p class="section-sub">We've made the entire process effortless — from scheduling to receiving your
+                    clothes back.</p>
+            </div>
+            <div class="steps-row">
+                <div class="step" data-animate="fade-up" data-delay="0">
+                    <div class="step-circle step-inactive">
+                        <span class="step-num-text">1</span>
+                    </div>
+                    <div class="step-label-tag">Schedule</div>
+                    <h3 class="step-title">Book a Pickup</h3>
+                    <p class="step-desc">Choose your service, select a convenient pickup time, and confirm your address
+                        — takes under 2 minutes.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step" data-animate="fade-up" data-delay="150">
+                    <div class="step-circle step-active-circle">
+                        <span class="step-num-text">2</span>
+                    </div>
+                    <div class="step-label-tag">We Clean</div>
+                    <h3 class="step-title">Expert Cleaning</h3>
+                    <p class="step-desc">Our trained team carefully washes, dries, and presses your clothes using
+                        premium, eco-friendly products.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step" data-animate="fade-up" data-delay="300">
+                    <div class="step-circle step-inactive">
+                        <span class="step-num-text">3</span>
+                    </div>
+                    <div class="step-label-tag">Delivered</div>
+                    <h3 class="step-title">Fresh at Your Door</h3>
+                    <p class="step-desc">Your freshly cleaned clothes are delivered to your doorstep, neatly packed and
+                        ready to wear.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER TRACKING -->
+    <section class="section" id="tracking">
+        <div class="container">
+            <div class="tracking-layout">
+                <div class="tracking-copy" data-animate="fade-right">
+                    <div class="section-label">Real-time updates</div>
+                    <h2 class="section-title">Track your order<br>every step of the way</h2>
+                    <p class="section-sub" style="margin-bottom:24px">No more wondering where your clothes are. Get
+                        real-time SMS and app updates as your order moves through each stage.</p>
+                    <div class="microcopy">
+                        <span class="micro-icon">🔒</span>
+                        Your privacy is protected - only you can see your order details
+                    </div>
+                    <a href="contact.html" class="btn-primary" style="margin-top:32px;display:inline-flex">Schedule
+                        Pickup </a>
+                </div>
+                <div class="tracking-widget" data-animate="fade-left">
+                    <div class="tw-header">
+                        <div class="tw-id">Order #FF-4829 · Placed today at 10:30 AM</div>
+                        <h3 class="tw-title">Live Order Status</h3>
+                    </div>
+                    <div class="tw-steps">
+                        <div class="tw-track-line">
+                            <div class="tw-track-fill" id="trackFill"></div>
+                        </div>
+                        <div class="tw-step done">
+                            <div class="tw-dot tw-dot-done">✓</div>
+                            <div class="tw-step-label">Pickup<br>Scheduled</div>
+                        </div>
+                        <div class="tw-step done">
+                            <div class="tw-dot tw-dot-done">✓</div>
+                            <div class="tw-step-label">Picked Up</div>
+                        </div>
+                        <div class="tw-step current">
+                            <div class="tw-dot tw-dot-current">⟳</div>
+                            <div class="tw-step-label">Cleaning<br>In Progress</div>
+                        </div>
+                        <div class="tw-step pending">
+                            <div class="tw-dot tw-dot-pending"></div>
+                            <div class="tw-step-label">Out for<br>Delivery</div>
+                        </div>
+                        <div class="tw-step pending">
+                            <div class="tw-dot tw-dot-pending"></div>
+                            <div class="tw-step-label">Delivered</div>
+                        </div>
+                    </div>
+                    <div class="tw-eta">
+                        <div>
+                            <div class="tw-eta-label">Estimated delivery</div>
+                            <div class="tw-eta-time">Today by 6:30 PM</div>
+                        </div>
+                        <div class="tw-truck">🚚</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE -->
+    <section class="section section-alt" id="why">
+        <div class="container">
+            <div class="why-layout">
+                <div class="why-copy" data-animate="fade-right">
+                    <div class="section-label">Why FreshFold</div>
+                    <h2 class="section-title">Built around your<br>convenience</h2>
+                    <p class="section-sub" style="margin-bottom:32px">Every decision we make is centered around saving
+                        you time and delivering quality you can count on.</p>
+                    <a href="contact.html" class="btn-dark">Get Started Today </a>
+                </div>
+                <div class="benefits-grid" data-animate="fade-left">
+                    <div class="benefit-card">
+                        <div class="benefit-icon" style="background:#EFF6FF">⚡</div>
+                        <div>
+                            <h4 class="benefit-title">Same-Day Delivery</h4>
+                            <p class="benefit-desc">Order before noon and receive your clean clothes the same evening.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon" style="background:#F0FDF4">🌿</div>
+                        <div>
+                            <h4 class="benefit-title">Eco-Friendly Cleaning</h4>
+                            <p class="benefit-desc">Biodegradable, skin-safe detergents gentle on clothes and the
+                                planet.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon" style="background:#FFFBEB">💰</div>
+                        <div>
+                            <h4 class="benefit-title">Affordable Pricing</h4>
+                            <p class="benefit-desc">Transparent pricing with no hidden fees. Pay only for what you send.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon" style="background:#FEF2F2">🛡️</div>
+                        <div>
+                            <h4 class="benefit-title">Clothes Fully Insured</h4>
+                            <p class="benefit-desc">Every garment is covered. Damage or loss? We replace or refund it.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBSCRIPTION PLANS -->
+    <section class="section" id="pricing">
+        <div class="container">
+            <div class="section-header center" data-animate="fade-up">
+                <div class="section-label">Subscription Plans</div>
+                <h2 class="section-title">Fresh laundry every week,<br>without the hassle</h2>
+                <p class="section-sub">Subscribe and save - your laundry handled on autopilot with guaranteed pickup
+                    slots every week.</p>
+            </div>
+            <div class="plans-grid">
+                <div class="plan-card" data-animate="fade-up" data-delay="0">
+                    <div class="plan-freq">Monthly · Basic</div>
+                    <div class="plan-name">Essentials</div>
+                    <div class="plan-price">₹999<span class="plan-period">/mo</span></div>
+                    <div class="plan-save">Save 10%</div>
+                    <ul class="plan-perks">
+                        <li><span class="perk-check">✔️</span> 4 pickups per month</li>
+                        <li><span class="perk-check">✔️</span> Up to 8kg per pickup</li>
+                        <li><span class="perk-check">✔️</span> Wash & Fold service</li>
+                        <li><span class="perk-muted">✔️</span> Standard delivery (next day)</li>
+                    </ul>
+                    <a href="contact.html" class="btn-plan-outline">Get Started</a>
+                </div>
+                <div class="plan-card plan-featured" data-animate="fade-up" data-delay="100">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-freq">Weekly · Pro</div>
+                    <div class="plan-name">FreshPlus</div>
+                    <div class="plan-price">₹1,799<span class="plan-period">/mo</span></div>
+                    <div class="plan-save">Save 20%</div>
+                    <ul class="plan-perks">
+                        <li><span class="perk-check">✔️</span> Weekly pickups (4/month)</li>
+                        <li><span class="perk-check">✔️</span> Up to 12kg per pickup</li>
+                        <li><span class="perk-check">✔️</span> Wash, Fold & Ironing</li>
+                        <li><span class="perk-check">✔️</span> Same-day delivery</li>
+                        <li><span class="perk-check">✔️</span> Priority support</li>
+                    </ul>
+                    <a href="contact.html" class="btn-plan-primary">Subscribe Now</a>
+                </div>
+                <div class="plan-card" data-animate="fade-up" data-delay="200">
+                    <div class="plan-freq">Premium · Family</div>
+                    <div class="plan-name">FreshFamily</div>
+                    <div class="plan-price">₹2,999<span class="plan-period">/mo</span></div>
+                    <div class="plan-save">Save 30%</div>
+                    <ul class="plan-perks">
+                        <li><span class="perk-check">✔️</span> Twice-weekly pickups</li>
+                        <li><span class="perk-check">✔️</span> Unlimited kg per pickup</li>
+                        <li><span class="perk-check">✔️</span> All services included</li>
+                        <li><span class="perk-check">✔️</span> Express delivery</li>
+                        <li><span class="perk-check">✔️</span> Dedicated account manager</li>
+                    </ul>
+                    <a href="contact.html" class="btn-plan-outline">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section-alt" id="reviews">
+        <div class="container">
+            <div class="section-header center" data-animate="fade-up">
+                <div class="section-label">What customers say</div>
+                <h2 class="section-title">Trusted by thousands<br>across the city</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-animate="fade-up" data-delay="0">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"FreshFold has completely changed my weekends. I used to spend hours
+                        doing laundry and now it just appears at my door, perfectly folded. Worth every rupee."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background:#DBEAFE;color:#1E40AF">PR</div>
+                        <div>
+                            <div class="author-name">Priya Ramamurthy</div>
+                            <div class="author-role">Software Engineer, Bengaluru</div>
+                            <div class="verified">Verified subscriber</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+                    <div class="stars">⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The dry cleaning service is outstanding. My formal suits come back
+                        looking like they just came from a boutique. The packaging alone shows how much they care."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background:#D1FAE5;color:#065F46">AK</div>
+                        <div>
+                            <div class="author-name">Arjun Khatri</div>
+                            <div class="author-role">Finance Manager, Mumbai</div>
+                            <div class="verified">Verified customer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"As a working mom, FreshFold is a lifesaver. The weekly plan means I
+                        never have to think about laundry. Kids' clothes come back spotless & even grass stains are
+                        gone!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background:#FEE2E2;color:#991B1B">SN</div>
+                        <div>
+                            <div class="author-name">Sneha Nair</div>
+                            <div class="author-role">School Principal, Chennai</div>
+                            <div class="verified">FreshFamily subscriber</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <div class="cta-bg-circle cta-c1"></div>
+        <div class="cta-bg-circle cta-c2"></div>
+        <div class="container cta-inner" data-animate="fade-up">
+            <div class="section-label" style="color:rgba(255,255,255,0.6)">Get started today</div>
+            <h2 class="cta-title">Ready for laundry-free evenings?</h2>
+            <p class="cta-sub">Join 15,000+ customers who've reclaimed their time. Your first pickup is always on time
+                 or it's free.</p>
+            <a href="contact.html" class="btn-cta-white">
+                Schedule Your First Pickup 
+            </a>
+            <div class="cta-trust-row">
+                <span>No subscription required</span>
+                <span class="trust-sep">·</span>
+                <span>Cancel anytime</span>
+                <span class="trust-sep">·</span>
+                <span>First-time 10% off</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span>Fresh</span>Fold</div>
+                    <p class="footer-tagline">Laundry at your doorstep. Professional. Eco-friendly. Always on
+                        Time. Making clean clothes the easiest part of your day.</p>
+                    <div class="social-row">
+                        <a href="#" class="social-btn" aria-label="Facebook">f</a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-btn" aria-label="Twitter">tw</a>
+                        <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-col-title">Services</div>
+                    <a href="service.html" class="footer-link">Wash & Fold</a>
+                    <a href="service.html" class="footer-link">Dry Cleaning</a>
+                    <a href="service.html" class="footer-link">Steam Ironing</a>
+                    <a href="service.html" class="footer-link">Express Service</a>
+                    <a href="#pricing" class="footer-link">Subscription Plans</a>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-col-title">Company</div>
+                    <a href="#" class="footer-link">About Us</a>
+                    <a href="#how" class="footer-link">How it Works</a>
+                    <a href="#" class="footer-link">Careers</a>
+                    <a href="#" class="footer-link">Blog</a>
+                    <a href="#" class="footer-link">Press</a>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-col-title">Contact</div>
+                    <a href="tel:+919800012345" class="footer-link">+91 98000 12345</a>
+                    <a href="mailto:hello@freshfold.in" class="footer-link">mailto:hello@freshfold.in</a>
+                    <span class="footer-link">📍 Bangalore, Mumbai, Chennai</span>
+                    <a href="#tracking" class="footer-link">Track Order</a>
+                    <a href="contact.html" class="footer-link">Support Center</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">Developed by Simran @ 2026 FreshFold. All rights reserved.</div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Refund Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

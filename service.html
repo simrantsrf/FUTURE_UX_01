@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wash & Fold - FreshFold</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                        <path
+                            d="M6.5 2h11a1.5 1.5 0 011.5 1.5v2A1.5 1.5 0 0117.5 7h-11A1.5 1.5 0 015 5.5v-2A1.5 1.5 0 016.5 2zM5 9h14l-1 13H6L5 9z" />
+                    </svg>
+                </div>
+                <span class="logo-text"><span>Fresh</span>Fold</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="service.html" class="nav-link active">Services</a></li>
+                <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="index.html#tracking" class="nav-link">Track Order</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn-nav-cta">Book Now </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mob-link">Home</a>
+            <a href="service.html" class="mob-link">Services</a>
+            <a href="index.html#pricing" class="mob-link">Pricing</a>
+            <a href="contact.html" class="mob-link">Contact</a>
+            <a href="contact.html" class="mob-cta">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- SERVICE HERO -->
+    <section class="service-hero">
+        <div class="container service-hero-grid">
+            <div class="service-hero-copy" data-animate="fade-right">
+                <div class="service-breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>›</span>
+                    <a href="service.html">Services</a>
+                    <span>›</span>
+                    <span>Wash & Fold</span>
+                </div>
+                <div class="service-badge">Wash & Fold</div>
+                <h1 class="service-hero-title">Professional<br><span class="hero-accent">Wash & Fold</span></h1>
+                <p class="service-hero-desc">Our most popular service - your clothes washed with premium, skin-safe
+                    detergents, dried to perfection, and hand-folded before delivery. Pickup and delivered within 24
+                    hours.</p>
+                <div class="service-cta-row">
+                    <a href="contact.html" class="btn-primary">Schedule Pickup</a>
+                    <div class="availability-note">
+                        <span class="avail-dot"></span>
+                        Same-day slots available
+                    </div>
+                </div>
+                <div class="service-tags">
+                    <span class="service-tag">Eco-Friendly</span>
+                    <span class="service-tag">Skin-Safe</span>
+                    <span class="service-tag">24hr Turnaround</span>
+                    <span class="service-tag">Insured</span>
+                    <span class="service-tag">Hand-Folded</span>
+                </div>
+            </div>
+            <div class="service-visual" data-animate="fade-left">
+                <div class="quality-card">
+                    <div class="quality-card-title">Quality Metrics</div>
+                    <div class="metric-row">
+                        <div class="metric-label">
+                            <span>Stain Removal Rate</span>
+                            <span class="metric-val">96%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" data-width="96"></div>
+                        </div>
+                    </div>
+                    <div class="metric-row">
+                        <div class="metric-label">
+                            <span>On-Time Delivery</span>
+                            <span class="metric-val">99.2%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" data-width="99"></div>
+                        </div>
+                    </div>
+                    <div class="metric-row">
+                        <div class="metric-label">
+                            <span>Customer Satisfaction</span>
+                            <span class="metric-val">4.9/5</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" data-width="98"></div>
+                        </div>
+                    </div>
+                    <div class="metric-row">
+                        <div class="metric-label">
+                            <span>Repeat Customer Rate</span>
+                            <span class="metric-val">87%</span>
+                        </div>
+                        <div class="metric-bar">
+                            <div class="metric-fill" data-width="87"></div>
+                        </div>
+                    </div>
+                    <div class="quality-stats-row">
+                        <div class="quality-stat">
+                            <div class="qs-num">15K+</div>
+                            <div class="qs-label">Orders done</div>
+                        </div>
+                        <div class="quality-stat">
+                            <div class="qs-num">50+</div>
+                            <div class="qs-label">Cities served</div>
+                        </div>
+                        <div class="quality-stat">
+                            <div class="qs-num">24hr</div>
+                            <div class="qs-label">Avg turnaround</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OTHER SERVICES NAV -->
+    <div class="services-nav-bar">
+        <div class="container services-nav-inner">
+            <span class="snb-label">Other Services:</span>
+            <a href="service.html" class="snb-item active">Wash & Fold</a>
+            <a href="service.html" class="snb-item">Dry Cleaning</a>
+            <a href="service.html" class="snb-item">Steam Ironing</a>
+            <a href="service.html" class="snb-item">Express Service</a>
+        </div>
+    </div>
+
+    <!-- FEATURES -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header center" data-animate="fade-up">
+                <div class="section-label">What's included</div>
+                <h2 class="section-title">Premium care in every step</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-animate="fade-up" data-delay="0">
+                    <div class="feature-icon-big">🌿</div>
+                    <h3 class="feature-card-title">Eco-Friendly</h3>
+                    <p class="feature-card-desc">Biodegradable, hypoallergenic detergents safe for babies, sensitive
+                        skin, and the environment.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="100">
+                    <div class="feature-icon-big">⚡</div>
+                    <h3 class="feature-card-title">Same-Day Option</h3>
+                    <p class="feature-card-desc">Book before 11 AM and receive your fresh laundry the same evening.
+                        Available 7 days a week.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="200">
+                    <div class="feature-icon-big">🛡️</div>
+                    <h3 class="feature-card-title">Fully Insured</h3>
+                    <p class="feature-card-desc">Every item you send is insured up to ₹5,000. Damage or loss? We cover
+                        it, no questions asked.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="300">
+                    <div class="feature-icon-big">📦</div>
+                    <h3 class="feature-card-title">Premium Packaging</h3>
+                    <p class="feature-card-desc">Returned in fresh, branded packaging & neatly organized so you can
+                        put them away immediately.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING TABLE -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="pricing-layout">
+                <div class="pricing-copy" data-animate="fade-right">
+                    <div class="section-label">Transparent Pricing</div>
+                    <h2 class="section-title">No surprises, ever</h2>
+                    <p class="section-sub">Pay only for the items you send. All prices include pickup, cleaning, and
+                        delivery.</p>
+                    <div class="microcopy" style="margin-top:20px">
+                        <span class="micro-icon">💡</span>
+                        Minimum order ₹199. Free delivery on orders above ₹399.
+                    </div>
+                </div>
+                <div class="pricing-table-wrap" data-animate="fade-left">
+                    <div class="pricing-table">
+                        <div class="pt-header">
+                            <span>Item / Category</span>
+                            <span>Price</span>
+                        </div>
+                        <div class="pt-row">
+                            <div>
+                                <div class="pt-item-name">Regular clothes (per kg)</div>
+                                <div class="pt-item-note">T-shirts, trousers, casuals</div>
+                            </div>
+                            <div class="pt-price">₹49/kg</div>
+                        </div>
+                        <div class="pt-row">
+                            <div>
+                                <div class="pt-item-name">Bed sheets & linens</div>
+                                <div class="pt-item-note">Single, double, queen</div>
+                            </div>
+                            <div class="pt-price">₹79/kg</div>
+                        </div>
+                        <div class="pt-row">
+                            <div>
+                                <div class="pt-item-name">Woolen & winter wear</div>
+                                <div class="pt-item-note">Sweaters, blankets, jackets</div>
+                            </div>
+                            <div class="pt-price">₹99/kg</div>
+                        </div>
+                        <div class="pt-row">
+                            <div>
+                                <div class="pt-item-name">Express service surcharge</div>
+                                <div class="pt-item-note">3-hour turnaround</div>
+                            </div>
+                            <div class="pt-price">₹50/kg</div>
+                        </div>
+                        <div class="pt-row pt-row-highlight">
+                            <div>
+                                <div class="pt-item-name" style="color:#1D4ED8">Subscription discount</div>
+                                <div class="pt-item-note" style="color:#93C5FD">FreshPlus & Family plans</div>
+                            </div>
+                            <div class="pt-price" style="color:#2563EB">-20% off</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="faq-layout">
+                <div class="faq-copy" data-animate="fade-right">
+                    <div class="section-label">FAQ</div>
+                    <h2 class="section-title">Frequently asked<br>questions</h2>
+                    <p class="section-sub" style="margin-bottom:24px">Can't find your answer? We're here to help.</p>
+                    <a href="contact.html" class="faq-support-link">Contact support </a>
+                </div>
+                <div class="faq-list" data-animate="fade-left">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How does FreshFold pick up my laundry?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            After you book a pickup, our delivery partner arrives at your door at the selected time. You
+                            hand over your clothes in any bag & we'll bring them back in our fresh packaging. No
+                            special preparation needed.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What if my clothes are damaged or lost?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Every order is fully insured up to ₹5,000. If any item is lost or damaged during our care,
+                            we'll issue a full refund or replacement & no hassle, no questions asked.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Are your detergents safe for children and sensitive skin?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Absolutely. We use hypoallergenic, biodegradable detergents that are dermatologically tested
+                            and free from harsh chemicals. Safe for babies, sensitive skin, and all fabric types.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I request a specific time slot for delivery?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes! During booking, you can select a preferred 2-hour delivery window. FreshPlus and
+                            FreshFamily subscribers get guaranteed priority slots with shorter windows.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Do you separate clothes before washing?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes. We sort all garments by color, fabric type, and wash temperature. Delicates are
+                            hand-washed separately. We follow care labels on every item before processing.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STICKY CTA BAR -->
+    <div class="sticky-cta-bar">
+        <div class="container sticky-cta-inner">
+           <div>
+               <div class="sticky-title">Ready to try Wash & Fold?</div>
+               <div class="sticky-sub">From ₹49/kg · Same-day delivery available · First order 10% off</div>
+           </div>
+               <a href="contact.html" class="btn-primary">Schedule Pickup →</a>
+          </div>
+       </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span>Fresh</span>Fold</div>
+                    <p class="footer-tagline">Laundry at your doorstep - professional, eco-friendly, and always on
+                        time.</p>
+                    <div class="social-row">
+                        <a href="#" class="social-btn" aria-label="Facebook">f</a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-btn" aria-label="Twitter">tw</a>
+                        <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-col-title">Services</div>
+                    <a href="service.html" class="footer-link">Wash & Fold</a>
+                    <a href="service.html" class="footer-link">Dry Cleaning</a>
+                    <a href="service.html" class="footer-link">Steam Ironing</a>
+                    <a href="service.html" class="footer-link">Express Service</a>
+                </div>
+                <div class="footer-col">
+                    <div class="footer-col-title">Company</div>
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="index.html#how" class="footer-link">How it Works</a>
+                    <a href="index.html#pricing" class="footer-link">Pricing</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+                <div class="footer-col">
+                  <div class="footer-col-title">Contact</div>
+                  <a href="tel:+919800012345" class="footer-link">📞 +91 98000 12345</a>
+                  <a href="mailto:hello@freshfold.in" class="footer-link">✉️ hello@freshfold.in</a>
+                  <a href="contact.html" class="footer-link">📍 Book a Pickup</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">Developed by Simran
+                    @ 2026 FreshFold. All rights reserved.</div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
